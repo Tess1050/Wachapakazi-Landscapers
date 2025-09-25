@@ -1,0 +1,38 @@
+ h1, h2, h3 {
+    color: #2e8b57;
+  }
+
+  .card {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .card-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  .card-text {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .btn-primary {
+    background-color: #2e8b57;
+    border-color: #2e8b57;
+  }
+
+  .btn-primary:hover {
+    background-color: #246b45;
+    border-color: #246b45;
+}
+
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #777;
+  }
